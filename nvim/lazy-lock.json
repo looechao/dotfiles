@@ -1,4 +1,6 @@
 {
+  "flash-zh.nvim": { "branch": "main", "commit": "5848840b5640e4688ac77aaf1d9dc71b68071f72" },
+  "flash.nvim": { "branch": "main", "commit": "5f0f270fdc7c5b0c21d903ee85b9cb06f2ac636a" },
   "hererocks": { "branch": "master", "commit": "ec31d070ae0076415c0175a2006b29496494d37a" },
   "im-select.nvim": { "branch": "master", "commit": "963a4e9d528ef8a8d328eeff690593b0146d30e2" },
   "jieba.vim": { "branch": "release", "commit": "ece63bb257d431e708ca2fe0286303b97509c3d1" },
