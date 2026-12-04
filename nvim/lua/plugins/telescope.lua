@@ -1,16 +1,14 @@
 return {
   "nvim-telescope/telescope.nvim",
-  tag = "0.1.8",
+  version = "*",
+  cmd = "Telescope",
   dependencies = {
     "nvim-lua/plenary.nvim",
   },
-  keys = function()
-    local builtin = require("telescope.builtin")
-    return {
-      { "<leader>ff", builtin.find_files },
-      { "<leader>fg", builtin.live_grep },
-      { "<leader>fb", builtin.buffers },
-      { "<leader>fh", builtin.help_tags },
-    }
-  end,
+  keys = {
+    { "<leader>ff", "<cmd>Telescope find_files<cr>", desc = "Find files" },
+    { "<leader>fg", "<cmd>Telescope live_grep<cr>", desc = "Live grep" },
+    { "<leader>fb", "<cmd>Telescope buffers<cr>", desc = "Buffers" },
+    { "<leader>fh", "<cmd>Telescope help_tags<cr>", desc = "Help tags" },
+  },
 }
